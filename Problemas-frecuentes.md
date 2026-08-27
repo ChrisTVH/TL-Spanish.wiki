@@ -1,24 +1,22 @@
-## ¿Por qué el juego no me abre?
-### ¿Por qué no me funcionan los mods de la workshop?
-Si compraste el juego desde Steam es común que el juego no te abra correctamente o los mods de la Workshop no funcionen así que puedes seguir estos pasos:
-
-1. Abre la carpeta raíz del juego desde **Steam** *(Clic der -> Administrar > Ver archivos locales)* y cierra completamente la Aplicación de **Steam**, retrocede una carpeta, debes quedar en la carpeta **common** Renombra la carpeta del juego con el nombre `guigubahuang`.
-2. Retrocede una carpeta más; debes quedar en **steamapps** y buscar el archivo `appmanifest_1468810.acf` y ábrelo con el editor de texto de tu preferencia. **A continuación debes dejar esta línea así:**
-```acf
-"installdir"		"guigubahuang"
-```
-3. Guarda los cambios en el archivo y vuelve a abrir la aplicación de **Steam**; si lo hiciste correctamente, el juego debería abrirse.
-### Solo usuarios de Linux
-4. Si eres un usuario de Linux y aún no te abre *(Clic der > Propiedades)*, deberás añadir a los parámetros de lanzamiento:
-```shell
-WINEDLLOVERRIDES="version.dll=n,b" %command%
-```
-## ¿Cómo instalar el mod?
-1. Lo primero es descargar el [mod](https://github.com/ChrisTVH/Tale-of-Immortal-Spanish/releases/) después vamos a la carpeta raíz del juego *(Clic der -> Administrar > Ver archivos locales)*.
-2. Buscamos la carpeta **ModExportData** y descomprimimos el **zip** dentro; debería quedar así:
-```shell
-ModExportData/
-└── Mod_pzAi9g
-```
-3. Abrir el juego, ponerlo en inglés y si es necesario ir a Mods Locales y activarlo.
-
+## ¿Por qué no abre el juego?
+### ¿Por qué no funcionan los mods de Steam Workshop?
+Si compraste el juego en Steam, es posible que no se inicie correctamente o que los mods de Steam Workshop no funcionen. Para solucionarlo, sigue estos pasos:
+1. Abre la carpeta raíz del juego desde Steam: haz clic derecho sobre el juego y selecciona **Administrar > Ver archivos locales**. Cierra Steam por completo y retrocede una carpeta hasta llegar a `common`. Renombra la carpeta del juego como `guigubahuang`.
+2. Retrocede una carpeta más hasta llegar a `steamapps`. Busca el archivo `appmanifest_1468810.acf` y ábrelo con un editor de texto. Asegúrate de que esta línea quede exactamente así:
+   ```acf
+   "installdir"		"guigubahuang"
+   ```
+3. Guarda los cambios y vuelve a abrir Steam. Si realizaste correctamente los pasos anteriores, el juego debería iniciarse y los mods de Workshop deberían funcionar.
+### Solo para usuarios de Linux
+4. Si utilizas Linux y el juego todavía no se inicia, abre sus propiedades desde Steam y añade el siguiente parámetro de lanzamiento:
+   ```shell
+   WINEDLLOVERRIDES="version.dll=n,b" %command%
+   ```
+## ¿Cómo instalar el [mod](https://github.com/ChrisTVH/Tale-of-Immortal-Spanish/releases/)?
+1. Descarga el [mod](https://github.com/ChrisTVH/Tale-of-Immortal-Spanish/releases/) y abre la carpeta raíz del juego desde Steam mediante **Administrar > Ver archivos locales**.
+2. Busca la carpeta `ModExportData` y extrae el archivo ZIP dentro de ella. La estructura debe quedar así:
+   ```text
+   ModExportData/
+   └── Mod_pzAi9g/
+   ```
+3. Abre el juego y, si es necesario, activa el mod desde la sección **Mods locales**.
