@@ -12,11 +12,12 @@ Si compraste el juego en Steam, es posible que no se inicie correctamente o que 
    ```shell
    WINEDLLOVERRIDES="version.dll=n,b" %command%
    ```
-## ¿Cómo instalar el [mod](https://github.com/ChrisTVH/Tale-of-Immortal-Spanish/releases/)?
-1. Descarga el [mod](https://github.com/ChrisTVH/Tale-of-Immortal-Spanish/releases/) y abre la carpeta raíz del juego desde Steam mediante **Administrar > Ver archivos locales**.
+## ¿Cómo instalar el [mod](https://github.com/ChrisTVH/TL-Spanish/releases/)?
+1. Descarga el [mod](https://github.com/ChrisTVH/TL-Spanish/releases/) y abre la carpeta raíz del juego desde Steam mediante **Administrar > Ver archivos locales**.
 2. Busca la carpeta `ModExportData` y extrae el archivo ZIP dentro de ella. La estructura debe quedar así:
    ```text
    ModExportData/
    └── Mod_pzAi9g/
    ```
 3. Abre el juego y, si es necesario, activa el mod desde la sección **Mods locales**.
+4. Selecciona Español en la Configuración y reinicia el juego.
